@@ -318,6 +318,7 @@ button { cursor: pointer; }
 .sun-times .arw.down { margin-left: 6px; }
 .facts .evt { color: var(--ink); font-weight: 600; align-items: center; }
 .facts .evt svg { width: 17px; height: 17px; flex: none; }
+.facts .evt.one-line { white-space: nowrap; }
 .ic.moon-new { opacity: .55; }
 .facts b { color: var(--ink); font-weight: 600; }
 
@@ -1516,7 +1517,8 @@ body:has(dialog[open]) :is(.page-scene, .festive, .days) *, body:has(dialog[open
     return [Math.floor((h + l - 7 * m + 114) / 31), ((h + l - 7 * m + 114) % 31) + 1];
   }
   // Major meteor shower peak nights (dates shift by about a day from year to year)
-  const METEOR_PEAKS = [[1, 3, "Quadrantids"], [4, 22, "Lyrids"], [5, 6, "Eta Aquariids"], [8, 12, "Perseids"], [10, 21, "Orionids"], [11, 17, "Leonids"], [12, 14, "Geminids"]];
+  const METEOR_PEAKS = [[1, 3, "Quadrantids"], [4, 22, "Lyrids"], [5, 6, "Eta Aquariids"], [7, 30, "Delta Aquariids"], [8, 12, "Perseids"], [10, 21, "Orionids"], [11, 17, "Leonids"], [12, 14, "Geminids"],
+    [12, 22, "Ursids"]];
 
   // Equinox/solstice moments (Meeus, "Astronomical Algorithms" ch. 27 — accurate to about a minute). which: 0 Mar, 1 Jun, 2 Sep, 3 Dec
   const SEASON_TERMS = [[485, 324.96, 1934.136], [203, 337.23, 32964.467], [199, 342.08, 20.186], [182, 27.85, 445267.112], [156, 73.14, 45036.886],
@@ -1535,13 +1537,14 @@ body:has(dialog[open]) :is(.page-scene, .festive, .days) *, body:has(dialog[open
     return (jde0 + 0.00001 * S / dl - 2440587.5) * 86400000;
   }
 
-  // Everything special for one year, keyed by local date → [{ art, name, label, note }] (label is the short card line)
+  // Everything special for one year, keyed by local date → [{ art, name, label, note, short }]
+  // (label is the card line; short replaces it where it doesn't fit on one line)
   const specialCache = {};
   function specialDaysOfYear(y) {
     const key = `${y}|${state.data?.om?.utc_offset_seconds || 0}`;
     if (specialCache[key]) return specialCache[key];
     const map = {};
-    const add = (m, d, art, name, note = "", label = name) => (map[ymdOf(y, m, d)] ||= []).push({ art, name, label, note });
+    const add = (m, d, art, name, note = "", label = name, short) => (map[ymdOf(y, m, d)] ||= []).push({ art, name, label, note, short });
     add(1, 1, "party", "New Year's Day");
     add(2, 14, "hearts", "Valentine's Day");
     add(3, 17, "shamrock", "St. Patrick's Day");
@@ -1557,7 +1560,7 @@ body:has(dialog[open]) :is(.page-scene, .festive, .days) *, body:has(dialog[open
     add(12, 24, "tree", "Christmas Eve");
     add(12, 25, "tree", "Christmas");
     add(12, 31, "ballDrop", "New Year's Eve");
-    for (const [m, d, name] of METEOR_PEAKS) add(m, d, "meteor", `${name} meteor shower`, "Peak night · best after midnight, away from city lights", "Meteor shower");
+    for (const [m, d, name] of METEOR_PEAKS) add(m, d, "meteor", `${name} meteor shower`, "Peak night · best after midnight, away from city lights", name, "Meteor shower");
     const off = (state.data?.om?.utc_offset_seconds || 0) * 1000;
     [["sprout", "First day of spring", "Spring equinox"], ["sun", "First day of summer", "Summer solstice"],
      ["leaves", "First day of fall", "Fall equinox"], ["snowman", "First day of winter", "Winter solstice"]].forEach(([art, name, what], which) => {
@@ -3293,13 +3296,26 @@ body:has(dialog[open]) :is(.page-scene, .festive, .days) *, body:has(dialog[open
               ${snow ? `<li>${UI.snow}<span>Snow <b>${snow}</b></span></li>` : ""}
               <li>${UI.wind}<span>${windText(d.wind, d.gust)}</span></li>
               <li class="sun" aria-label="Sunrise ${fmtClock(d.sunrise, true)}, sunset ${fmtClock(d.sunset, true)}">${UI.sunPath}<span class="sun-times">${UI.sunUp}${fmtClock(d.sunrise, true)}${UI.sunDown}${fmtClock(d.sunset, true)}</span></li>
-              ${events.map((ev) => `<li class="evt">${eventIcon(ev)}<span>${esc(ev.label)}</span></li>`).join("")}
+              ${events.map((ev) => `<li class="evt"${ev.short ? ` data-label="${esc(ev.label)}" data-short="${esc(ev.short)}"` : ""}>${eventIcon(ev)}<span>${esc(ev.label)}</span></li>`).join("")}
             </ul>
           </div>
         </div>
       </article>`;
     }).join("");
+    fitEventLabels();
   }
+  // Event lines with a short form use it only where the full label doesn't fit on one line
+  function fitEventLabels() {
+    for (const li of document.querySelectorAll("#days .evt[data-short]")) {
+      const text = li.lastElementChild;
+      li.classList.add("one-line");
+      text.textContent = li.dataset.label;
+      if (text.scrollWidth <= text.clientWidth) continue;
+      li.classList.remove("one-line");
+      text.textContent = li.dataset.short;
+    }
+  }
+  new ResizeObserver(fitEventLabels).observe($("days"));
 
   /* ---------- Day detail dialog ---------- */
   function openDay(d, n) {
