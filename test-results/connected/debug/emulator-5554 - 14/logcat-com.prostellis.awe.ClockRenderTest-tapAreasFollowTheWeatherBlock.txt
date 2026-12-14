@@ -1,0 +1,99 @@
+12-14 21:51:24.799  5079  5117 I TestRunner: started: tapAreasFollowTheWeatherBlock(com.prostellis.awe.ClockRenderTest)
+12-14 21:51:24.804  1426  5255 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-14 21:51:24.804  1426  5255 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-14 21:51:24.804  1426  5255 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-14 21:51:24.804  1426  5255 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-14 21:51:24.804  1426  5255 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-14 21:51:24.805  1426  5255 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-14 21:51:24.805  1426  5255 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-14 21:51:24.805  1426  5255 I NamespaceManager: Package 1 name not found! Using module version.
+12-14 21:51:24.805  1426  5255 W PhenotypeConfigurationU: Update for unknown DeviceConfig package com.google.android.gms.auth_api_proxy [CONTEXT service_id=204 ]
+12-14 21:51:24.805  1426  5255 W PhenotypeConfigurationU: bwix: No package exists for config package: com.google.android.gms.auth_api_proxy
+12-14 21:51:24.805  1426  5255 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-14 21:51:24.805  1426  5255 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-14 21:51:24.805  1426  5255 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):21)
+12-14 21:51:24.805  1426  5255 W PhenotypeConfigurationU: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-14 21:51:24.805  1426  5255 W PhenotypeConfigurationU: 	at zhv.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-14 21:51:24.805  1426  5255 W PhenotypeConfigurationU: 	at hjm.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-14 21:51:24.805  1426  5255 W PhenotypeConfigurationU: 	at hjl.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):11)
+12-14 21:51:24.805  1426  5255 W PhenotypeConfigurationU: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-14 21:51:24.805  1426  5255 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-14 21:51:24.805  1426  5255 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-14 21:51:24.805  1426  5255 W PhenotypeConfigurationU: 	at java.lang.Thread.run(Thread.java:1012)
+12-14 21:51:24.809  1474  4938 I ModuleSetMgr: Download of container feature appsearch_dynamite_impl is disabled.
+12-14 21:51:24.817  1474  4938 I ModuleSetMgr: Download of container feature brella_dynamite is disabled.
+12-14 21:51:24.825  1474  4938 I ModuleSetMgr: Download of container feature cameraconnectivity_impl is disabled.
+12-14 21:51:24.827  1523  2315 I PhenotypeBackgroundRecv: Successfully updated snapshot for com.google.android.libraries.performance.primes#com.google.android.apps.wellbeing
+12-14 21:51:24.833  1474  4938 I ModuleSetMgr: Download of container feature dck_management is disabled.
+12-14 21:51:24.838  1474  4938 I ModuleSetMgr: Download of container feature easyunlock is disabled.
+12-14 21:51:24.838  1523  2315 W TimedProcessReaper: Scheduling killing of process to refresh configuration
+12-14 21:51:24.852  1474  4938 I ModuleSetMgr: Download of container feature enterprise is disabled.
+12-14 21:51:24.856  1474  4938 I ModuleSetMgr: Download of container feature enterprise_zt_mp_complete is disabled.
+12-14 21:51:24.863  1474  4938 I ModuleSetMgr: Download of container feature fast_pair is disabled.
+12-14 21:51:24.872  1474  4938 I ModuleSetMgr: Download of container feature game_platform is disabled.
+12-14 21:51:24.881  1474  4938 I ModuleSetMgr: Download of container feature games is disabled.
+12-14 21:51:24.883  1426  5255 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-14 21:51:24.883  1426  5255 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-14 21:51:24.883  1426  5255 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-14 21:51:24.883  1426  5255 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-14 21:51:24.883  1426  5255 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-14 21:51:24.883  1426  5255 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-14 21:51:24.884  1426  5255 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-14 21:51:24.884  1426  5255 I NamespaceManager: Package 1 name not found! Using module version.
+12-14 21:51:24.884  1426  5255 W PhenotypeConfigurationU: Update for unknown DeviceConfig package com.google.android.gms.reminders [CONTEXT service_id=204 ]
+12-14 21:51:24.884  1426  5255 W PhenotypeConfigurationU: bwix: No package exists for config package: com.google.android.gms.reminders
+12-14 21:51:24.884  1426  5255 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-14 21:51:24.884  1426  5255 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-14 21:51:24.884  1426  5255 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):21)
+12-14 21:51:24.884  1426  5255 W PhenotypeConfigurationU: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-14 21:51:24.884  1426  5255 W PhenotypeConfigurationU: 	at zhv.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-14 21:51:24.884  1426  5255 W PhenotypeConfigurationU: 	at hjm.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-14 21:51:24.884  1426  5255 W PhenotypeConfigurationU: 	at hjl.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):11)
+12-14 21:51:24.884  1426  5255 W PhenotypeConfigurationU: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-14 21:51:24.884  1426  5255 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-14 21:51:24.884  1426  5255 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-14 21:51:24.884  1426  5255 W PhenotypeConfigurationU: 	at java.lang.Thread.run(Thread.java:1012)
+12-14 21:51:24.892  1474  4938 I ModuleSetMgr: Download of container feature growth_upgradeparty is disabled.
+12-14 21:51:24.901  1474  4938 I ModuleSetMgr: Download of container feature tflite_dynamite is disabled.
+12-14 21:51:24.907  1474  4938 I ModuleSetMgr: Download of container feature homegraph is disabled.
+12-14 21:51:24.910  1474  3351 I ChimeraConfigurator: Detected pending changes for urgent request: []. Pending module sets: container:2318189190800+mlkit.barcode.ui+mlkit.ocr.common+vision.barcode,maps_core:2643207015100800+maps_core,tflite_dynamite:2640104055100800+tflite_dynamite,vision_ocr:2316024025100000+vision.ocr
+12-14 21:51:24.911  1474  4719 W GmsPipelineLogger: GmsPipelineLogger Failed to obtain device id [CONTEXT service_id=256 ]
+12-14 21:51:24.911  1474  4719 W GmsPipelineLogger: java.lang.NullPointerException
+12-14 21:51:24.911  1474  4719 W GmsPipelineLogger: 	at dhat.y(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-14 21:51:24.911  1474  4719 W GmsPipelineLogger: 	at avot.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-14 21:51:24.911  1474  4719 W GmsPipelineLogger: 	at avot.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-14 21:51:24.911  1474  4719 W GmsPipelineLogger: 	at avor.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-14 21:51:24.911  1474  4719 W GmsPipelineLogger: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
+12-14 21:51:24.911  1474  4719 W GmsPipelineLogger: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-14 21:51:24.911  1474  4719 W GmsPipelineLogger: 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-14 21:51:24.911  1474  4719 W GmsPipelineLogger: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
+12-14 21:51:24.911  1474  4719 W GmsPipelineLogger: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-14 21:51:24.911  1474  4719 W GmsPipelineLogger: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-14 21:51:24.911  1474  4719 W GmsPipelineLogger: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-14 21:51:24.911  1474  4719 W GmsPipelineLogger: 	at java.lang.Thread.run(Thread.java:1012)
+12-14 21:51:24.915  1426  4890 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-14 21:51:24.915  1426  4890 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-14 21:51:24.915  1426  4890 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-14 21:51:24.916  1426  4890 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-14 21:51:24.916  1426  4890 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-14 21:51:24.916  1426  4890 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-14 21:51:24.916  1426  4890 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-14 21:51:24.916  1426  4890 I NamespaceManager: Package 1 name not found! Using module version.
+12-14 21:51:24.916  1426  4890 W PhenotypeConfigurationU: Update for unknown DeviceConfig package com.google.android.client_error_logging [CONTEXT service_id=204 ]
+12-14 21:51:24.916  1426  4890 W PhenotypeConfigurationU: bwix: No package exists for config package: com.google.android.client_error_logging
+12-14 21:51:24.916  1426  4890 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-14 21:51:24.916  1426  4890 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-14 21:51:24.916  1426  4890 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):21)
+12-14 21:51:24.916  1426  4890 W PhenotypeConfigurationU: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-14 21:51:24.916  1426  4890 W PhenotypeConfigurationU: 	at zhv.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-14 21:51:24.916  1426  4890 W PhenotypeConfigurationU: 	at hjm.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-14 21:51:24.916  1426  4890 W PhenotypeConfigurationU: 	at hjl.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):11)
+12-14 21:51:24.916  1426  4890 W PhenotypeConfigurationU: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-14 21:51:24.916  1426  4890 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-14 21:51:24.916  1426  4890 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-14 21:51:24.916  1426  4890 W PhenotypeConfigurationU: 	at java.lang.Thread.run(Thread.java:1012)
+12-14 21:51:24.922  1474  4938 I ModuleSetMgr: Download of container feature magictether is disabled.
+12-14 21:51:24.923  1474  4938 I ModuleSetMgr: Download of container feature maps_core is disabled.
+12-14 21:51:24.925  1474  4938 I ModuleSetMgr: Download of container feature mlkit.docscan.crop is disabled.
+12-14 21:51:24.929  1474  4938 I ModuleSetMgr: Download of container feature mlkit.docscan.enhance is disabled.
+12-14 21:51:24.943  5079  5117 I TestRunner: finished: tapAreasFollowTheWeatherBlock(com.prostellis.awe.ClockRenderTest)

@@ -1,0 +1,280 @@
+12-14 21:51:49.910  5079  5117 I TestRunner: started: drawsTransparencyOverAWallpaper(com.prostellis.awe.WidgetRenderTest)
+12-14 21:51:50.188  5383  5448 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-14 21:51:50.199  5383  5448 I Icing   : Indexing done com.google.android.gms-apps
+12-14 21:51:50.207  5383  5448 I Icing   : Indexing com.google.android.gms-internal.3p:MobileApplication from com.google.android.gms
+12-14 21:51:50.213  5383  5448 I Icing   : Indexing done com.google.android.gms-internal.3p:MobileApplication
+12-14 21:51:50.598   839   839 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-14 21:51:50.800  5291  5297 I .gms.persistent: Compiler allocated 4914KB to compile void bwhy.D(java.util.Set, java.util.List, dmtw, java.lang.String, boolean, dzew, bwhx, java.util.LinkedHashMap, dhlq, boolean, edam)
+12-14 21:51:50.804  5291  5360 E bwfc    : Phenotype API error. Event # edax@dba1cf23, EventCode: 5 [CONTEXT service_id=51 ]
+12-14 21:51:50.804  5291  5360 E bwfc    : bwdx: 29501: Stale snapshot for com.google.android.gms.dtdi#com.google.android.gms(change count changed - expected 3  but was 1)
+12-14 21:51:50.804  5291  5360 E bwfc    : 	at bwfg.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):16)
+12-14 21:51:50.804  5291  5360 E bwfc    : 	at bwff.g(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-14 21:51:50.804  5291  5360 E bwfc    : 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-14 21:51:50.804  5291  5360 E bwfc    : 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-14 21:51:50.804  5291  5360 E bwfc    : 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-14 21:51:50.804  5291  5360 E bwfc    : 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
+12-14 21:51:50.804  5291  5360 E bwfc    : 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-14 21:51:50.804  5291  5360 E bwfc    : 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-14 21:51:50.804  5291  5360 E bwfc    : 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
+12-14 21:51:50.804  5291  5360 E bwfc    : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-14 21:51:50.804  5291  5360 E bwfc    : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-14 21:51:50.804  5291  5360 E bwfc    : 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-14 21:51:50.804  5291  5360 E bwfc    : 	at java.lang.Thread.run(Thread.java:1012)
+12-14 21:51:50.806  5291  5324 E bwfc    : Phenotype API error. Event # edax@230b8475, EventCode: 5 [CONTEXT service_id=51 ]
+12-14 21:51:50.806  5291  5324 E bwfc    : bwdx: 29501: Stale snapshot for com.google.android.gms.magictether(change count changed - expected 1  but was 0)
+12-14 21:51:50.806  5291  5324 E bwfc    : 	at bwfg.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):16)
+12-14 21:51:50.806  5291  5324 E bwfc    : 	at bwff.g(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-14 21:51:50.806  5291  5324 E bwfc    : 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-14 21:51:50.806  5291  5324 E bwfc    : 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-14 21:51:50.806  5291  5324 E bwfc    : 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-14 21:51:50.806  5291  5324 E bwfc    : 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
+12-14 21:51:50.806  5291  5324 E bwfc    : 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-14 21:51:50.806  5291  5324 E bwfc    : 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-14 21:51:50.806  5291  5324 E bwfc    : 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
+12-14 21:51:50.806  5291  5324 E bwfc    : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-14 21:51:50.806  5291  5324 E bwfc    : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-14 21:51:50.806  5291  5324 E bwfc    : 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-14 21:51:50.806  5291  5324 E bwfc    : 	at java.lang.Thread.run(Thread.java:1012)
+12-14 21:51:50.812  5291  5324 W AsyncOperation: operation=CommitToConfigurationOperationCall, opStatusCode=29501 [CONTEXT service_id=51 ]
+12-14 21:51:50.812  5291  5324 W AsyncOperation: OperationException[Status{statusCode=Stale snapshot for com.google.android.gms.magictether(change count changed - expected 1  but was 0), resolution=null}]
+12-14 21:51:50.812  5291  5324 W AsyncOperation: 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-14 21:51:50.812  5291  5324 W AsyncOperation: 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-14 21:51:50.812  5291  5324 W AsyncOperation: 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-14 21:51:50.812  5291  5324 W AsyncOperation: 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
+12-14 21:51:50.812  5291  5324 W AsyncOperation: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-14 21:51:50.812  5291  5324 W AsyncOperation: 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-14 21:51:50.812  5291  5324 W AsyncOperation: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
+12-14 21:51:50.812  5291  5324 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-14 21:51:50.812  5291  5324 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-14 21:51:50.812  5291  5324 W AsyncOperation: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-14 21:51:50.812  5291  5324 W AsyncOperation: 	at java.lang.Thread.run(Thread.java:1012)
+12-14 21:51:50.813  5383  5495 W MobStoreFlagStore: Failed to commit due to stale snapshot for com.google.android.gms.magictether, triggering flag update. Experiments may be delayed til next app start.
+12-14 21:51:50.815  5291  5324 E bwfc    : Phenotype API error. Event # edax@230b8475, EventCode: 5 [CONTEXT service_id=51 ]
+12-14 21:51:50.815  5291  5324 E bwfc    : bwdx: 29501: Stale snapshot for com.google.android.gms.magictether(change count changed - expected 1  but was 0)
+12-14 21:51:50.815  5291  5324 E bwfc    : 	at bwfg.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):16)
+12-14 21:51:50.815  5291  5324 E bwfc    : 	at bwff.g(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-14 21:51:50.815  5291  5324 E bwfc    : 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-14 21:51:50.815  5291  5324 E bwfc    : 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-14 21:51:50.815  5291  5324 E bwfc    : 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-14 21:51:50.815  5291  5324 E bwfc    : 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
+12-14 21:51:50.815  5291  5324 E bwfc    : 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-14 21:51:50.815  5291  5324 E bwfc    : 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-14 21:51:50.815  5291  5324 E bwfc    : 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
+12-14 21:51:50.815  5291  5324 E bwfc    : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-14 21:51:50.815  5291  5324 E bwfc    : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-14 21:51:50.815  5291  5324 E bwfc    : 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-14 21:51:50.815  5291  5324 E bwfc    : 	at java.lang.Thread.run(Thread.java:1012)
+12-14 21:51:50.816  5291  5324 W AsyncOperation: operation=CommitToConfigurationOperationCall, opStatusCode=29501 [CONTEXT service_id=51 ]
+12-14 21:51:50.816  5291  5324 W AsyncOperation: OperationException[Status{statusCode=Stale snapshot for com.google.android.gms.magictether(change count changed - expected 1  but was 0), resolution=null}]
+12-14 21:51:50.816  5291  5324 W AsyncOperation: 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-14 21:51:50.816  5291  5324 W AsyncOperation: 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-14 21:51:50.816  5291  5324 W AsyncOperation: 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-14 21:51:50.816  5291  5324 W AsyncOperation: 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
+12-14 21:51:50.816  5291  5324 W AsyncOperation: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-14 21:51:50.816  5291  5324 W AsyncOperation: 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-14 21:51:50.816  5291  5324 W AsyncOperation: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
+12-14 21:51:50.816  5291  5324 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-14 21:51:50.816  5291  5324 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-14 21:51:50.816  5291  5324 W AsyncOperation: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-14 21:51:50.816  5291  5324 W AsyncOperation: 	at java.lang.Thread.run(Thread.java:1012)
+12-14 21:51:50.818  5291  5742 W MobStoreFlagStore: Failed to commit due to stale snapshot for com.google.android.gms.magictether, triggering flag update. Experiments may be delayed til next app start.
+12-14 21:51:50.819  5291  5324 E bwfc    : Phenotype API error. Event # edax@49df1324, EventCode: 5 [CONTEXT service_id=51 ]
+12-14 21:51:50.819  5291  5324 E bwfc    : bwdx: 29501: Stale snapshot for com.google.android.gms.maps#com.google.android.gms(change count changed - expected 3  but was 1)
+12-14 21:51:50.819  5291  5324 E bwfc    : 	at bwfg.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):16)
+12-14 21:51:50.819  5291  5324 E bwfc    : 	at bwff.g(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-14 21:51:50.819  5291  5324 E bwfc    : 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-14 21:51:50.819  5291  5324 E bwfc    : 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-14 21:51:50.819  5291  5324 E bwfc    : 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-14 21:51:50.819  5291  5324 E bwfc    : 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
+12-14 21:51:50.819  5291  5324 E bwfc    : 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-14 21:51:50.819  5291  5324 E bwfc    : 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-14 21:51:50.819  5291  5324 E bwfc    : 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
+12-14 21:51:50.819  5291  5324 E bwfc    : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-14 21:51:50.819  5291  5324 E bwfc    : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-14 21:51:50.819  5291  5324 E bwfc    : 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-14 21:51:50.819  5291  5324 E bwfc    : 	at java.lang.Thread.run(Thread.java:1012)
+12-14 21:51:50.820  5291  5324 W AsyncOperation: operation=CommitToConfigurationOperationCall, opStatusCode=29501 [CONTEXT service_id=51 ]
+12-14 21:51:50.820  5291  5324 W AsyncOperation: OperationException[Status{statusCode=Stale snapshot for com.google.android.gms.maps#com.google.android.gms(change count changed - expected 3  but was 1), resolution=null}]
+12-14 21:51:50.820  5291  5324 W AsyncOperation: 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-14 21:51:50.820  5291  5324 W AsyncOperation: 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-14 21:51:50.820  5291  5324 W AsyncOperation: 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-14 21:51:50.820  5291  5324 W AsyncOperation: 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
+12-14 21:51:50.820  5291  5324 W AsyncOperation: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-14 21:51:50.820  5291  5324 W AsyncOperation: 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-14 21:51:50.820  5291  5324 W AsyncOperation: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
+12-14 21:51:50.820  5291  5324 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-14 21:51:50.820  5291  5324 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-14 21:51:50.820  5291  5324 W AsyncOperation: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-14 21:51:50.820  5291  5324 W AsyncOperation: 	at java.lang.Thread.run(Thread.java:1012)
+12-14 21:51:50.821  5291  5360 W AsyncOperation: operation=CommitToConfigurationOperationCall, opStatusCode=29501 [CONTEXT service_id=51 ]
+12-14 21:51:50.821  5291  5360 W AsyncOperation: OperationException[Status{statusCode=Stale snapshot for com.google.android.gms.dtdi#com.google.android.gms(change count changed - expected 3  but was 1), resolution=null}]
+12-14 21:51:50.821  5291  5360 W AsyncOperation: 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-14 21:51:50.821  5291  5360 W AsyncOperation: 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-14 21:51:50.821  5291  5360 W AsyncOperation: 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-14 21:51:50.821  5291  5360 W AsyncOperation: 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
+12-14 21:51:50.821  5291  5360 W AsyncOperation: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-14 21:51:50.821  5291  5360 W AsyncOperation: 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-14 21:51:50.821  5291  5360 W AsyncOperation: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
+12-14 21:51:50.821  5291  5360 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-14 21:51:50.821  5291  5360 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-14 21:51:50.821  5291  5360 W AsyncOperation: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-14 21:51:50.821  5291  5360 W AsyncOperation: 	at java.lang.Thread.run(Thread.java:1012)
+12-14 21:51:50.824  5383  5495 W MobStoreFlagStore: Failed to commit due to stale snapshot for com.google.android.gms.maps#com.google.android.gms, triggering flag update. Experiments may be delayed til next app start.
+12-14 21:51:50.825  5383  5495 W MobStoreFlagStore: Failed to commit due to stale snapshot for com.google.android.gms.dtdi#com.google.android.gms, triggering flag update. Experiments may be delayed til next app start.
+12-14 21:51:50.831  5291  5360 E bwfc    : Phenotype API error. Event # edax@be78197, EventCode: 5 [CONTEXT service_id=51 ]
+12-14 21:51:50.831  5291  5360 E bwfc    : bwdx: 29501: Stale snapshot for com.google.android.gms.personalsafety(change count changed - expected 1  but was 0)
+12-14 21:51:50.831  5291  5360 E bwfc    : 	at bwfg.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):16)
+12-14 21:51:50.831  5291  5360 E bwfc    : 	at bwff.g(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-14 21:51:50.831  5291  5360 E bwfc    : 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-14 21:51:50.831  5291  5360 E bwfc    : 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-14 21:51:50.831  5291  5360 E bwfc    : 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-14 21:51:50.831  5291  5360 E bwfc    : 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
+12-14 21:51:50.831  5291  5360 E bwfc    : 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-14 21:51:50.831  5291  5360 E bwfc    : 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-14 21:51:50.831  5291  5360 E bwfc    : 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
+12-14 21:51:50.831  5291  5360 E bwfc    : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-14 21:51:50.831  5291  5360 E bwfc    : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-14 21:51:50.831  5291  5360 E bwfc    : 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-14 21:51:50.831  5291  5360 E bwfc    : 	at java.lang.Thread.run(Thread.java:1012)
+12-14 21:51:50.833  5291  5360 W AsyncOperation: operation=CommitToConfigurationOperationCall, opStatusCode=29501 [CONTEXT service_id=51 ]
+12-14 21:51:50.833  5291  5360 W AsyncOperation: OperationException[Status{statusCode=Stale snapshot for com.google.android.gms.personalsafety(change count changed - expected 1  but was 0), resolution=null}]
+12-14 21:51:50.833  5291  5360 W AsyncOperation: 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-14 21:51:50.833  5291  5360 W AsyncOperation: 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-14 21:51:50.833  5291  5360 W AsyncOperation: 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-14 21:51:50.833  5291  5360 W AsyncOperation: 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
+12-14 21:51:50.833  5291  5360 W AsyncOperation: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-14 21:51:50.833  5291  5360 W AsyncOperation: 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-14 21:51:50.833  5291  5360 W AsyncOperation: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
+12-14 21:51:50.833  5291  5360 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-14 21:51:50.833  5291  5360 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-14 21:51:50.833  5291  5360 W AsyncOperation: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-14 21:51:50.833  5291  5360 W AsyncOperation: 	at java.lang.Thread.run(Thread.java:1012)
+12-14 21:51:50.845  5383  5495 W MobStoreFlagStore: Failed to commit due to stale snapshot for com.google.android.gms.personalsafety, triggering flag update. Experiments may be delayed til next app start.
+12-14 21:51:50.847  5291  5324 E bwfc    : Phenotype API error. Event # edax@497bac03, EventCode: 5 [CONTEXT service_id=51 ]
+12-14 21:51:50.847  5291  5324 E bwfc    : bwdx: 29501: Stale snapshot for com.google.android.gms.phonesky_recovery(change count changed - expected 1  but was 0)
+12-14 21:51:50.847  5291  5324 E bwfc    : 	at bwfg.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):16)
+12-14 21:51:50.847  5291  5324 E bwfc    : 	at bwff.g(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-14 21:51:50.847  5291  5324 E bwfc    : 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-14 21:51:50.847  5291  5324 E bwfc    : 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-14 21:51:50.847  5291  5324 E bwfc    : 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-14 21:51:50.847  5291  5324 E bwfc    : 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
+12-14 21:51:50.847  5291  5324 E bwfc    : 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-14 21:51:50.847  5291  5324 E bwfc    : 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-14 21:51:50.847  5291  5324 E bwfc    : 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
+12-14 21:51:50.847  5291  5324 E bwfc    : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-14 21:51:50.847  5291  5324 E bwfc    : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-14 21:51:50.847  5291  5324 E bwfc    : 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-14 21:51:50.847  5291  5324 E bwfc    : 	at java.lang.Thread.run(Thread.java:1012)
+12-14 21:51:50.852  5291  5324 W AsyncOperation: operation=CommitToConfigurationOperationCall, opStatusCode=29501 [CONTEXT service_id=51 ]
+12-14 21:51:50.852  5291  5324 W AsyncOperation: OperationException[Status{statusCode=Stale snapshot for com.google.android.gms.phonesky_recovery(change count changed - expected 1  but was 0), resolution=null}]
+12-14 21:51:50.852  5291  5324 W AsyncOperation: 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-14 21:51:50.852  5291  5324 W AsyncOperation: 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-14 21:51:50.852  5291  5324 W AsyncOperation: 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-14 21:51:50.852  5291  5324 W AsyncOperation: 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
+12-14 21:51:50.852  5291  5324 W AsyncOperation: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-14 21:51:50.852  5291  5324 W AsyncOperation: 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-14 21:51:50.852  5291  5324 W AsyncOperation: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
+12-14 21:51:50.852  5291  5324 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-14 21:51:50.852  5291  5324 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-14 21:51:50.852  5291  5324 W AsyncOperation: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-14 21:51:50.852  5291  5324 W AsyncOperation: 	at java.lang.Thread.run(Thread.java:1012)
+12-14 21:51:50.854  5383  5495 W MobStoreFlagStore: Failed to commit due to stale snapshot for com.google.android.gms.phonesky_recovery, triggering flag update. Experiments may be delayed til next app start.
+12-14 21:51:50.855  5291  5360 E bwfc    : Phenotype API error. Event # edax@cc0604e7, EventCode: 5 [CONTEXT service_id=51 ]
+12-14 21:51:50.855  5291  5360 E bwfc    : bwdx: 29501: Stale snapshot for com.google.android.gms.vision(change count changed - expected 1  but was 0)
+12-14 21:51:50.855  5291  5360 E bwfc    : 	at bwfg.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):16)
+12-14 21:51:50.855  5291  5360 E bwfc    : 	at bwff.g(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-14 21:51:50.855  5291  5360 E bwfc    : 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-14 21:51:50.855  5291  5360 E bwfc    : 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-14 21:51:50.855  5291  5360 E bwfc    : 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-14 21:51:50.855  5291  5360 E bwfc    : 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
+12-14 21:51:50.855  5291  5360 E bwfc    : 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-14 21:51:50.855  5291  5360 E bwfc    : 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-14 21:51:50.855  5291  5360 E bwfc    : 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
+12-14 21:51:50.855  5291  5360 E bwfc    : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-14 21:51:50.855  5291  5360 E bwfc    : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-14 21:51:50.855  5291  5360 E bwfc    : 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-14 21:51:50.855  5291  5360 E bwfc    : 	at java.lang.Thread.run(Thread.java:1012)
+12-14 21:51:50.856  5291  5360 W AsyncOperation: operation=CommitToConfigurationOperationCall, opStatusCode=29501 [CONTEXT service_id=51 ]
+12-14 21:51:50.856  5291  5360 W AsyncOperation: OperationException[Status{statusCode=Stale snapshot for com.google.android.gms.vision(change count changed - expected 1  but was 0), resolution=null}]
+12-14 21:51:50.856  5291  5360 W AsyncOperation: 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-14 21:51:50.856  5291  5360 W AsyncOperation: 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-14 21:51:50.856  5291  5360 W AsyncOperation: 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-14 21:51:50.856  5291  5360 W AsyncOperation: 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
+12-14 21:51:50.856  5291  5360 W AsyncOperation: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-14 21:51:50.856  5291  5360 W AsyncOperation: 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-14 21:51:50.856  5291  5360 W AsyncOperation: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
+12-14 21:51:50.856  5291  5360 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-14 21:51:50.856  5291  5360 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-14 21:51:50.856  5291  5360 W AsyncOperation: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-14 21:51:50.856  5291  5360 W AsyncOperation: 	at java.lang.Thread.run(Thread.java:1012)
+12-14 21:51:50.857  5383  5495 W MobStoreFlagStore: Failed to commit due to stale snapshot for com.google.android.gms.vision, triggering flag update. Experiments may be delayed til next app start.
+12-14 21:51:50.866  5291  5737 W .gms.persistent: Long monitor contention with owner [com.google.android.gms.chimera.container.intentoperation.PersistentIntentOperationChimeraService-Executor] idle (5640) at void hjm.run()(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3) waiters=0 in void hjm.run() for 4.216s
+12-14 21:51:50.872  5291  5737 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-14 21:51:50.873  5291  5737 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-14 21:51:50.873  5291  5737 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-14 21:51:50.874  5291  5737 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-14 21:51:50.875  5291  5737 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-14 21:51:50.875  5291  5737 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-14 21:51:50.876  5291  5737 I NamespaceManager: Package 1 name not found! Using module version.
+12-14 21:51:50.877  5291  5737 I NamespaceManager: Package rkpd name not found! Using module version.
+12-14 21:51:50.880  5291  5737 I NamespaceManager: Package android.companion name not found! Using module version.
+12-14 21:51:50.882  5291  5737 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-14 21:51:50.883  5291  5737 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-14 21:51:50.883  5291  5737 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-14 21:51:50.884  5291  5737 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-14 21:51:50.885  5291  5737 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-14 21:51:50.885  5291  5737 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-14 21:51:50.886  5291  5737 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-14 21:51:50.889  5291  5737 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-14 21:51:50.890  5291  5737 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-14 21:51:50.891  5291  5737 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-14 21:51:50.891  5291  5737 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-14 21:51:50.892  5291  5737 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-14 21:51:50.893  5291  5737 W PhenotypeConfigurationU: Update for unknown DeviceConfig package com.google.android.gms.backup [CONTEXT service_id=204 ]
+12-14 21:51:50.893  5291  5737 W PhenotypeConfigurationU: bwix: No package exists for config package: com.google.android.gms.backup
+12-14 21:51:50.893  5291  5737 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-14 21:51:50.893  5291  5737 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-14 21:51:50.893  5291  5737 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):21)
+12-14 21:51:50.893  5291  5737 W PhenotypeConfigurationU: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-14 21:51:50.893  5291  5737 W PhenotypeConfigurationU: 	at zhv.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-14 21:51:50.893  5291  5737 W PhenotypeConfigurationU: 	at hjm.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-14 21:51:50.893  5291  5737 W PhenotypeConfigurationU: 	at hjl.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):11)
+12-14 21:51:50.893  5291  5737 W PhenotypeConfigurationU: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-14 21:51:50.893  5291  5737 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-14 21:51:50.893  5291  5737 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-14 21:51:50.893  5291  5737 W PhenotypeConfigurationU: 	at java.lang.Thread.run(Thread.java:1012)
+12-14 21:51:50.897  5291  5640 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-14 21:51:50.897  5291  5640 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-14 21:51:50.898  5291  5640 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-14 21:51:50.899  5291  5640 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-14 21:51:50.899  5291  5640 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-14 21:51:50.900  5291  5640 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-14 21:51:50.901  5291  5640 I NamespaceManager: Package 1 name not found! Using module version.
+12-14 21:51:50.901  5291  5640 I NamespaceManager: Package rkpd name not found! Using module version.
+12-14 21:51:50.902  5291  5640 I NamespaceManager: Package android.companion name not found! Using module version.
+12-14 21:51:50.902  5291  5640 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-14 21:51:50.903  5291  5640 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-14 21:51:50.903  5291  5640 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-14 21:51:50.904  5291  5640 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-14 21:51:50.904  5291  5640 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-14 21:51:50.905  5291  5640 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-14 21:51:50.905  5291  5640 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-14 21:51:50.906  5291  5640 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-14 21:51:50.906  5291  5640 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-14 21:51:50.907  5291  5640 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-14 21:51:50.907  5291  5640 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-14 21:51:50.908  5291  5640 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-14 21:51:50.909  5291  5640 W PhenotypeConfigurationU: Update for unknown DeviceConfig package com.google.android.gms.geotimezone [CONTEXT service_id=204 ]
+12-14 21:51:50.909  5291  5640 W PhenotypeConfigurationU: bwix: No package exists for config package: com.google.android.gms.geotimezone
+12-14 21:51:50.909  5291  5640 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-14 21:51:50.909  5291  5640 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-14 21:51:50.909  5291  5640 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):21)
+12-14 21:51:50.909  5291  5640 W PhenotypeConfigurationU: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-14 21:51:50.909  5291  5640 W PhenotypeConfigurationU: 	at zhv.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-14 21:51:50.909  5291  5640 W PhenotypeConfigurationU: 	at hjm.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-14 21:51:50.909  5291  5640 W PhenotypeConfigurationU: 	at hjl.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):11)
+12-14 21:51:50.909  5291  5640 W PhenotypeConfigurationU: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-14 21:51:50.909  5291  5640 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-14 21:51:50.909  5291  5640 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-14 21:51:50.909  5291  5640 W PhenotypeConfigurationU: 	at java.lang.Thread.run(Thread.java:1012)
+12-14 21:51:50.909  5079  5117 I TestRunner: finished: drawsTransparencyOverAWallpaper(com.prostellis.awe.WidgetRenderTest)

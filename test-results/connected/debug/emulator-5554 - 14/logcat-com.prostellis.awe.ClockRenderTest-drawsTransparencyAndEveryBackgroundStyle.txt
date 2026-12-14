@@ -1,0 +1,123 @@
+12-14 21:51:24.944  5079  5117 I TestRunner: started: drawsTransparencyAndEveryBackgroundStyle(com.prostellis.awe.ClockRenderTest)
+12-14 21:51:24.949  1474  3351 I DynamiteModule: Considering local module com.google.android.gms.cronet_dynamite:0 and remote module com.google.android.gms.cronet_dynamite:2411
+12-14 21:51:24.950  1474  3351 I DynamiteModule: Selected remote version of com.google.android.gms.cronet_dynamite, version >= 2411
+12-14 21:51:24.952  1474  3351 W ziparchive: Unable to open '/data/user_de/0/com.google.android.gms/app_chimera/m/00000001/CronetDynamite.dm': No such file or directory
+12-14 21:51:24.954  1474  3351 I gle.android.gms: Waiting for a blocking GC ClassLinker
+12-14 21:51:24.962  1426  4894 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-14 21:51:24.962  1426  4894 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-14 21:51:24.963  1426  4894 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-14 21:51:24.963  1426  4894 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-14 21:51:24.963  1426  4894 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-14 21:51:24.963  1426  4894 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-14 21:51:24.963  1426  4894 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-14 21:51:24.964  1426  4894 I NamespaceManager: Package 1 name not found! Using module version.
+12-14 21:51:24.964  1426  4894 W PhenotypeConfigurationU: Update for unknown DeviceConfig package com.google.android.gms.romanesco [CONTEXT service_id=204 ]
+12-14 21:51:24.964  1426  4894 W PhenotypeConfigurationU: bwix: No package exists for config package: com.google.android.gms.romanesco
+12-14 21:51:24.964  1426  4894 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-14 21:51:24.964  1426  4894 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-14 21:51:24.964  1426  4894 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):21)
+12-14 21:51:24.964  1426  4894 W PhenotypeConfigurationU: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-14 21:51:24.964  1426  4894 W PhenotypeConfigurationU: 	at zhv.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-14 21:51:24.964  1426  4894 W PhenotypeConfigurationU: 	at hjm.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-14 21:51:24.964  1426  4894 W PhenotypeConfigurationU: 	at hjl.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):11)
+12-14 21:51:24.964  1426  4894 W PhenotypeConfigurationU: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-14 21:51:24.964  1426  4894 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-14 21:51:24.964  1426  4894 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-14 21:51:24.964  1426  4894 W PhenotypeConfigurationU: 	at java.lang.Thread.run(Thread.java:1012)
+12-14 21:51:24.980  1474  4938 I ModuleSetMgr: Download of container feature multipackage_debug is disabled.
+12-14 21:51:24.980  1474  4938 I ModuleSetMgr: Download of container feature payse is disabled.
+12-14 21:51:24.989  4289  4363 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of com.google.android.apps.messaging.shared.experiments.receiver.BuglePhenotypeBroadcastReceiver@6c3f672
+12-14 21:51:25.010  1788  1788 I A       : Refusing EXCLUSIVE task 21, it is already pending. Try again in 359 seconds.
+12-14 21:51:25.013  1788  1788 I BgTaskExecutorImpl: Starting EXCLUSIVE background task FETCH_CONFIGS_FROM_PHENOTYPE.
+12-14 21:51:25.027  1474  4938 I ModuleSetMgr: Download of container feature permissions_debug is disabled.
+12-14 21:51:25.027  1474  4938 I ModuleSetMgr: Download of container feature play_cloud_search is disabled.
+12-14 21:51:25.027  1474  4938 I ModuleSetMgr: Download of container feature semanticlocation_debug is disabled.
+12-14 21:51:25.027  1474  4938 I ModuleSetMgr: Download of container feature tflite_delegate_edgetpu is disabled.
+12-14 21:51:25.027  1474  4938 I ModuleSetMgr: Download of container feature tflite_delegate_test is disabled.
+12-14 21:51:25.027  1474  4938 I ModuleSetMgr: Download of container feature tflite_gpu_dynamite is disabled.
+12-14 21:51:25.027  1474  4938 I ModuleSetMgr: Download of container feature userstatus_impl is disabled.
+12-14 21:51:25.027  1474  4938 I ModuleSetMgr: Download of container feature usonia_iam is disabled.
+12-14 21:51:25.027  1474  4938 I ModuleSetMgr: Download of container feature vision.face is disabled.
+12-14 21:51:25.027  1474  4938 I ModuleSetMgr: Download of container feature vision.ica is disabled.
+12-14 21:51:25.027  1474  4938 I ModuleSetMgr: Download of container feature vision.ocr is disabled.
+12-14 21:51:25.028  1474  4938 I ModuleSetMgr: Pending container module APKs: []
+12-14 21:51:25.028  1474  4938 I ModuleSetMgr: Pending non-container module APKs: []
+12-14 21:51:25.032  1788  2633 W TimedProcessReaper: Scheduling killing of process to refresh configuration
+12-14 21:51:25.042  1474  5174 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-14 21:51:25.042  1474  5174 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-14 21:51:25.042  1474  5174 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-14 21:51:25.042  1474  5174 V Backup  : [PhenotypeConfigIO] Phenotype broadcast received for different package
+12-14 21:51:25.042  1474  5174 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-14 21:51:25.044  1474  4789 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-14 21:51:25.044  1474  4789 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-14 21:51:25.044  1474  4789 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.auth_api_phone [CONTEXT service_id=340 ]
+12-14 21:51:25.046  1474  5174 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-14 21:51:25.051  1474  5174 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-14 21:51:25.053  1426  5257 I PTCommittedOperation: Receive new configuration for com.google.android.gms.auth_api_phone
+12-14 21:51:25.071  1474  4789 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-14 21:51:25.072  1474  4789 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-14 21:51:25.072  1474  4789 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-14 21:51:25.120  1426  5255 I PTCommittedOperation: Receive new configuration for com.google.android.gms.auth_api_proxy
+12-14 21:51:25.161  1788  2574 W TimedProcessReaper: Scheduling killing of process to refresh configuration
+12-14 21:51:25.162  1788  1788 I A       : Refusing EXCLUSIVE task 21, it is already pending. Try again in 359 seconds.
+12-14 21:51:25.184  1426  5184 I PTCommittedOperation: Receive new configuration for com.google.android.client_error_logging
+12-14 21:51:25.208  1426  5259 I PTCommittedOperation: Receive new configuration for com.google.android.gms.romanesco
+12-14 21:51:25.238  1474  4789 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-14 21:51:25.242  1474  4789 V Backup  : [PhenotypeConfigIO] Phenotype broadcast received for different package
+12-14 21:51:25.243  1474  4789 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-14 21:51:25.243  1474  5267 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-14 21:51:25.244  1474  5266 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-14 21:51:25.245  1474  5266 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-14 21:51:25.245  1474  5267 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-14 21:51:25.246  1474  5267 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.auth_api_proxy [CONTEXT service_id=340 ]
+12-14 21:51:25.246  1474  5267 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-14 21:51:25.247  1474  5267 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-14 21:51:25.249  1474  5266 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-14 21:51:25.250  1474  5266 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-14 21:51:25.250  1474  5266 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-14 21:51:25.252  1474  5160 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-14 21:51:25.252  1474  5160 V Backup  : [PhenotypeConfigIO] Phenotype broadcast received for different package
+12-14 21:51:25.252  1474  5160 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-14 21:51:25.253  1474  4800 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-14 21:51:25.253  1474  4790 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-14 21:51:25.254  1474  4790 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-14 21:51:25.254  1474  4800 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-14 21:51:25.255  1474  4800 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.client_error_logging [CONTEXT service_id=340 ]
+12-14 21:51:25.255  1474  4800 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-14 21:51:25.256  1474  4800 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-14 21:51:25.257  1474  4790 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-14 21:51:25.257  1474  4790 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-14 21:51:25.258  1474  4790 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-14 21:51:25.258  1474  5269 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-14 21:51:25.258  1474  5269 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-14 21:51:25.259  1474  5269 V Backup  : [PhenotypeConfigIO] Phenotype broadcast received for different package
+12-14 21:51:25.260  1474  5269 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-14 21:51:25.260  1474  5265 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-14 21:51:25.261  1474  5265 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-14 21:51:25.261  1474  5265 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-14 21:51:25.262  1474  5265 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.romanesco [CONTEXT service_id=340 ]
+12-14 21:51:25.263  1474  5269 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-14 21:51:25.263  1474  5269 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-14 21:51:25.264  1474  5269 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-14 21:51:25.264  1474  5269 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-14 21:51:25.265  1474  5265 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-14 21:51:25.269  1426  3623 I PackageUpdateTaskChimer: Scheduling Phenotype config package catchup updates to be 86400 seconds from now (1797285085269) [CONTEXT service_id=51 ]
+12-14 21:51:25.275  4289  4374 I PhenotypeBackgroundRecv: Successfully updated snapshot for com.google.android.libraries.mobileconfiguration#com.google.android.apps.messaging
+12-14 21:51:25.278  4289  4363 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of com.google.android.apps.messaging.shared.experiments.receiver.BuglePhenotypeBroadcastReceiver@5022935
+12-14 21:51:25.279  4289  4812 I PhenotypeBackgroundRecv: Successfully updated snapshot for com.google.android.libraries.internal.growth.growthkit#com.google.android.apps.messaging
+12-14 21:51:25.281  4289  4363 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of com.google.android.apps.messaging.shared.experiments.receiver.BuglePhenotypeBroadcastReceiver@b3923b1
+12-14 21:51:25.282  4289  4374 I PhenotypeBackgroundRecv: Successfully updated snapshot for com.google.android.libraries.performance.primes#com.google.android.apps.messaging
+12-14 21:51:25.283  4289  4363 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of com.google.android.apps.messaging.shared.experiments.receiver.BuglePhenotypeBroadcastReceiver@a0d6004
+12-14 21:51:25.284  4289  4289 I PhenotypeBackgroundRecv: Skipping com.google.lighter.android#com.google.android.apps.messaging which doesn't use ProcessStable flags.
+12-14 21:51:25.343  4289  4363 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of com.google.android.apps.messaging.shared.experiments.receiver.BuglePhenotypeBroadcastReceiver@6effab3
+12-14 21:51:25.344  4289  4289 I PhenotypeBackgroundRecv: Skipping com.google.android.gms.icing.mdd#com.google.android.apps.messaging which doesn't use ProcessStable flags.
+12-14 21:51:25.347  4289  4389 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of com.google.android.apps.messaging.shared.experiments.receiver.BuglePhenotypeBroadcastReceiver@3e58f0f
+12-14 21:51:25.348  4289  4812 I PhenotypeBackgroundRecv: Successfully updated snapshot for com.google.android.libraries.notifications.platform#com.google.android.apps.messaging
+12-14 21:51:25.352  4289  4363 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of com.google.android.apps.messaging.shared.experiments.receiver.BuglePhenotypeBroadcastReceiver@7b4517a
+12-14 21:51:25.352  4289  4289 I PhenotypeBackgroundRecv: Skipping com.google.android.apps.messaging.auto#com.google.android.apps.messaging which doesn't use ProcessStable flags.
+12-14 21:51:25.374  1474  1484 I gle.android.gms: Background young concurrent copying GC freed 184544(9243KB) AllocSpace objects, 64(2272KB) LOS objects, 33% free, 17MB/26MB, paused 93us,20us total 559.244ms
+12-14 21:51:25.374  1474  3351 I gle.android.gms: WaitForGcToComplete blocked ClassLinker on Background for 419.691ms
+12-14 21:51:25.388  1426  3623 I HeterodyneSyncScheduler: Scheduling adaptive one off task with window [14400, 604800] in seconds [CONTEXT service_id=51 ]
+12-14 21:51:25.395  1788  2633 W TimedProcessReaper: Scheduling killing of process to refresh configuration
+12-14 21:51:25.396  1788  1788 I A       : Refusing EXCLUSIVE task 21, it is already pending. Try again in 358 seconds.
+12-14 21:51:25.399  5079  5117 I TestRunner: finished: drawsTransparencyAndEveryBackgroundStyle(com.prostellis.awe.ClockRenderTest)

@@ -1,0 +1,82 @@
+12-14 21:51:18.294  5079  5117 I TestRunner: started: homeScreenViewsAndSettingsLoad(com.prostellis.awe.ClockRenderTest)
+12-14 21:51:18.296  4418  4622 I PhenotypeBackgroundRecv: Successfully updated snapshot for com.google.android.libraries.notifications#com.google.android.googlequicksearchbox
+12-14 21:51:18.313  1474  4719 I Icing   : Indexing done com.google.android.gms-apps
+12-14 21:51:18.316  1426  3195 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-14 21:51:18.316  1426  3195 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-14 21:51:18.317  1426  3195 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-14 21:51:18.317  1426  3195 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-14 21:51:18.318  1426  3195 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-14 21:51:18.318  1426  3195 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-14 21:51:18.319  1426  3195 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-14 21:51:18.319  1426  3195 I NamespaceManager: Package 1 name not found! Using module version.
+12-14 21:51:18.350   522   531 I system_server: Background young concurrent copying GC freed 720322(28MB) AllocSpace objects, 37(736KB) LOS objects, 46% free, 28MB/52MB, paused 30us,69us total 116.391ms
+12-14 21:51:18.390  5079  5117 D CompatibilityChangeReporter: Compat change id reported: 210923482; UID 10192; state: ENABLED
+12-14 21:51:18.393  1474  3472 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-14 21:51:18.394  1600  1600 I AiAiEcho: AppFetcherImpl onPackageChanged com.prostellis.awe.test.
+12-14 21:51:18.394  1600  4218 I AiAiEcho: AppIndexer Package:[com.prostellis.awe.test] UserProfile:[0] Enabled:[true].
+12-14 21:51:18.395  1600  4218 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.prostellis.awe.test], userId:[0], reason:[package is updated.].
+12-14 21:51:18.396  3773  5133 I PhenotypeBackgroundRecv: Successfully updated snapshot for com.google.android.projection.gearhead
+12-14 21:51:18.409  1474  3472 I Icing   : Indexing done com.google.android.gms-apps
+12-14 21:51:18.410  5079  5117 D CompatibilityChangeReporter: Compat change id reported: 171228096; UID 10192; state: ENABLED
+12-14 21:51:18.417  1788  1788 I A       : Refusing EXCLUSIVE task 21, it is already pending. Try again in 359 seconds.
+12-14 21:51:18.423  4418  4454 I PhenotypeBackgroundRecv: Successfully updated snapshot for com.google.android.libraries.personalization.footprints#com.google.android.googlequicksearchbox
+12-14 21:51:18.424  4418  4418 I PhenotypeBackgroundRecv: Skipping com.google.android.apps.search.soundsearch.user#com.google.android.googlequicksearchbox which doesn't use ProcessStable flags.
+12-14 21:51:18.427  1474  3472 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-14 21:51:18.428  1474  3472 I Icing   : Indexing done com.google.android.gms-apps
+12-14 21:51:18.428  4418  4418 I PhenotypeBackgroundRecv: Skipping com.google.android.libraries.search.assistant.invocation.device#com.google.android.googlequicksearchbox which doesn't use ProcessStable flags.
+12-14 21:51:18.429  4418  4418 I PhenotypeBackgroundRecv: Skipping com.google.android.apps.search.soundsearch.device#com.google.android.googlequicksearchbox which doesn't use ProcessStable flags.
+12-14 21:51:18.429  4418  4418 I PhenotypeBackgroundRecv: Skipping com.google.android.libraries.search.googleapp.device#com.google.android.googlequicksearchbox which doesn't use ProcessStable flags.
+12-14 21:51:18.430  4418  4418 I PhenotypeBackgroundRecv: Skipping com.google.android.gms.icing.mdd#com.google.android.googlequicksearchbox which doesn't use ProcessStable flags.
+12-14 21:51:18.430  4418  4418 I PhenotypeBackgroundRecv: Skipping com.google.vr.c9#com.google.android.googlequicksearchbox which doesn't use ProcessStable flags.
+12-14 21:51:18.431  4418  4418 I PhenotypeBackgroundRecv: Skipping com.google.android.apps.search.lens.device#com.google.android.googlequicksearchbox which doesn't use ProcessStable flags.
+12-14 21:51:18.446  2677  2677 I PhenotypeBackgroundRecv: Skipping com.google.android.gms.clearcut_client#com.android.chrome which doesn't use ProcessStable flags.
+12-14 21:51:18.454  1474  3472 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-14 21:51:18.461  1474  3472 I Icing   : Indexing done com.google.android.gms-apps
+12-14 21:51:18.462  1474  3472 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-14 21:51:18.464  1474  3472 I Icing   : Indexing done com.google.android.gms-apps
+12-14 21:51:18.469  1426  3195 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-14 21:51:18.469  1426  3195 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-14 21:51:18.470  1426  3195 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-14 21:51:18.470  1426  3195 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-14 21:51:18.471  1426  3195 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-14 21:51:18.471  1426  3195 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-14 21:51:18.472  1426  3195 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-14 21:51:18.472  1426  3195 I NamespaceManager: Package 1 name not found! Using module version.
+12-14 21:51:18.493  1474  3472 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-14 21:51:18.502  1474  3472 I Icing   : Indexing done com.google.android.gms-apps
+12-14 21:51:18.522  1600  1600 I AiAiEcho: AppFetcherImpl onPackageChanged com.prostellis.awe.
+12-14 21:51:18.522  1600  4217 I AiAiEcho: AppIndexer Package:[com.prostellis.awe] UserProfile:[0] Enabled:[true].
+12-14 21:51:18.522  1600  4217 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.prostellis.awe], userId:[0], reason:[package is updated.].
+12-14 21:51:18.564  3773  5133 I PhenotypeBackgroundRecv: Successfully updated snapshot for com.google.android.libraries.consentverifier#com.google.android.projection.gearhead
+12-14 21:51:18.577  3052  3052 I PhenotypeBackgroundRecv: Skipping com.google.android.libraries.search.device#com.google.android.tts which doesn't use ProcessStable flags.
+12-14 21:51:18.590  1788  1788 I A       : Refusing EXCLUSIVE task 21, it is already pending. Try again in 359 seconds.
+12-14 21:51:18.592  1788  1788 I A       : Refusing EXCLUSIVE task 21, it is already pending. Try again in 359 seconds.
+12-14 21:51:18.593  1788  1788 I A       : Refusing EXCLUSIVE task 21, it is already pending. Try again in 359 seconds.
+12-14 21:51:18.595  1788  1788 I A       : Refusing EXCLUSIVE task 21, it is already pending. Try again in 359 seconds.
+12-14 21:51:18.596  1788  1788 I A       : Refusing EXCLUSIVE task 21, it is already pending. Try again in 359 seconds.
+12-14 21:51:18.598  1788  1788 I A       : Refusing EXCLUSIVE task 21, it is already pending. Try again in 359 seconds.
+12-14 21:51:18.600  1788  1788 I A       : Refusing EXCLUSIVE task 21, it is already pending. Try again in 359 seconds.
+12-14 21:51:18.608  1788  2350 W A       : Can't format flag AndroidGsaVelourJars__velour_birthdaydoodle_jar__name to integer.
+12-14 21:51:18.609  1788  2350 W A       : Can't format flag AndroidGsaVelourJars__velour_call_jar__name to integer.
+12-14 21:51:18.610  1788  2350 W A       : Can't format flag AndroidGsaVelourJars__velour_canvas_jar__name to integer.
+12-14 21:51:18.610  1788  2350 W A       : Can't format flag AndroidGsaVelourJars__velour_chkpkg_jar__name to integer.
+12-14 21:51:18.610  1788  2350 W A       : Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+12-14 21:51:18.611  1788  2350 W A       : Can't format flag AndroidGsaVelourJars__velour_dining_jar__name to integer.
+12-14 21:51:18.611  1788  2350 W A       : Can't format flag AndroidGsaVelourJars__velour_doodle_notifications_jar__name to integer.
+12-14 21:51:18.611  1788  2350 W A       : Can't format flag AndroidGsaVelourJars__velour_imageviewer_jar__name to integer.
+12-14 21:51:18.611  1788  2350 W A       : Can't format flag AndroidGsaVelourJars__velour_ipa_jar__name to integer.
+12-14 21:51:18.611  1788  2350 W A       : Can't format flag AndroidGsaVelourJars__velour_jslocation_jar__name to integer.
+12-14 21:51:18.612  1788  2350 W A       : Can't format flag AndroidGsaVelourJars__velour_localintent_jar__name to integer.
+12-14 21:51:18.612  1788  2350 W A       : Can't format flag AndroidGsaVelourJars__velour_messaging_jar__name to integer.
+12-14 21:51:18.612  1788  2350 W A       : Can't format flag AndroidGsaVelourJars__velour_nativesrp_activity_jar__name to integer.
+12-14 21:51:18.612  1788  2350 W A       : Can't format flag AndroidGsaVelourJars__velour_nativesrp_presenter_jar__name to integer.
+12-14 21:51:18.612  1788  2350 W A       : Can't format flag AndroidGsaVelourJars__velour_nowcontent_jar__name to integer.
+12-14 21:51:18.612  1788  2350 W A       : Can't format flag AndroidGsaVelourJars__velour_recents_activity_jar__name to integer.
+12-14 21:51:18.612  1788  2350 W A       : Can't format flag AndroidGsaVelourJars__velour_save_jar__name to integer.
+12-14 21:51:18.613  1788  2350 W A       : Can't format flag AndroidGsaVelourJars__velour_searchresults_activity_jar__name to integer.
+12-14 21:51:18.613  1788  2350 W A       : Can't format flag AndroidGsaVelourJars__velour_test_jar__name to integer.
+12-14 21:51:18.613  1788  2350 W A       : Can't format flag AndroidGsaVelourJars__velour_weather_jar__name to integer.
+12-14 21:51:18.613  1788  2350 W A       : Can't format flag bindle_flags__bloblobber_blob to integer.
+12-14 21:51:18.613  1788  2350 W A       : Can't format flag bindle_flags__velour_jar to integer.
+12-14 21:51:18.619  1426  1493 W BpBinder: Large outgoing transaction of 323684 bytes, interface descriptor , code 4
+12-14 21:51:18.620  5079  5117 I TestRunner: finished: homeScreenViewsAndSettingsLoad(com.prostellis.awe.ClockRenderTest)

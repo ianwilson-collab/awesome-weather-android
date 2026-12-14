@@ -1,0 +1,156 @@
+12-14 21:51:46.765  5079  5117 I TestRunner: started: homeScreenViewsLoad(com.prostellis.awe.WidgetRenderTest)
+12-14 21:51:46.774  5291  5714 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.gass.chimera.SchedulePeriodicTasksService started execution. cause:5 exec_start_elapsed_seconds: 144 [CONTEXT service_id=218 ]
+12-14 21:51:46.781  3067  5290 D TrafficStats: tagSocket(119) with statsTag=0x1809, statsUid=-1
+12-14 21:51:46.782  3067  5290 D TrafficStats: tagSocket(119) with statsTag=0x1809, statsUid=-1
+12-14 21:51:46.784  3067  5290 D TrafficStats: tagSocket(119) with statsTag=0x1809, statsUid=-1
+12-14 21:51:46.783  3067  3067 W binder:3067_6: type=1400 audit(0.0:195): avc:  denied  { read } for  name="u:object_r:system_adbd_prop:s0" dev="tmpfs" ino=292 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:system_adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
+12-14 21:51:46.791  3067  5290 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-14 21:51:46.791  3067  3067 W binder:3067_6: type=1400 audit(0.0:196): avc:  denied  { read } for  name="u:object_r:adbd_prop:s0" dev="tmpfs" ino=60 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
+12-14 21:51:46.796  3067  5290 W libc    : Access denied finding property "service.adb.tls.port"
+12-14 21:51:46.802  5291  5514 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.gass.chimera.SchedulePeriodicTasksService finished executing. cause:5 result: 1 elapsed_millis: 70 uptime_millis: 70 exec_start_elapsed_seconds: 144 [CONTEXT service_id=218 ]
+12-14 21:51:46.845  5291  5742 I TapAndPay: Disabling TapAndPay HCE service [CONTEXT service_id=79 ]
+12-14 21:51:46.846  5383  5487 W Pay     : Active account was null, notification task will be cancelled. [CONTEXT service_id=198 ]
+12-14 21:51:46.846  5383  5487 W Pay     : No account found on the task or the device. Notification task will not be rescheduled. [CONTEXT service_id=198 ]
+12-14 21:51:46.847  5291  5714 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 144 [CONTEXT service_id=218 ]
+12-14 21:51:46.892  5291  5514 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 2 elapsed_millis: 56 uptime_millis: 56 exec_start_elapsed_seconds: 144 [CONTEXT service_id=218 ]
+12-14 21:51:46.913  1055  1055 D CarrierSvcBindHelper: onPackageModified: com.google.android.gms
+12-14 21:51:46.913  1055  1055 D CarrierSvcBindHelper: No carrier app for: 0
+12-14 21:51:46.914  1031  1031 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-14 21:51:46.915   840   866 I PermissionControllerServiceImpl: Updating user sensitive for uid 10131
+12-14 21:51:46.916  5383  5652 E PhenotypeFlagCommitter: Retrieving snapshot for com.google.android.gms.playlog.uploader failed
+12-14 21:51:46.916  5383  5652 E PhenotypeFlagCommitter: java.util.concurrent.TimeoutException: Timed out waiting for Task
+12-14 21:51:46.916  5383  5652 E PhenotypeFlagCommitter: 	at cfsz.o(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-14 21:51:46.916  5383  5652 E PhenotypeFlagCommitter: 	at bwch.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-14 21:51:46.916  5383  5652 E PhenotypeFlagCommitter: 	at bwch.j(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-14 21:51:46.916  5383  5652 E PhenotypeFlagCommitter: 	at bwch.h(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-14 21:51:46.916  5383  5652 E PhenotypeFlagCommitter: 	at com.google.android.gms.clearcut.init.ClearcutInitChimeraIntentService.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):5)
+12-14 21:51:46.916  5383  5652 E PhenotypeFlagCommitter: 	at zdm.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-14 21:51:46.916  5383  5652 E PhenotypeFlagCommitter: 	at com.google.android.gms.clearcut.init.DefaultPriorityClearcutInitChimeraIntentService.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-14 21:51:46.916  5383  5652 E PhenotypeFlagCommitter: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-14 21:51:46.916  5383  5652 E PhenotypeFlagCommitter: 	at zhv.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-14 21:51:46.916  5383  5652 E PhenotypeFlagCommitter: 	at hjm.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-14 21:51:46.916  5383  5652 E PhenotypeFlagCommitter: 	at hjl.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):11)
+12-14 21:51:46.916  5383  5652 E PhenotypeFlagCommitter: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-14 21:51:46.916  5383  5652 E PhenotypeFlagCommitter: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-14 21:51:46.916  5383  5652 E PhenotypeFlagCommitter: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-14 21:51:46.916  5383  5652 E PhenotypeFlagCommitter: 	at java.lang.Thread.run(Thread.java:1012)
+12-14 21:51:46.917   522   613 I RoleService: Granting default roles...
+12-14 21:51:46.921  1031  1031 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-14 21:51:46.922   839   839 D ControlsListingControllerImpl: ServiceConfig reloaded, count: 0
+12-14 21:51:46.940  1055  1358 D ImsResolver: maybeAddedImsService, packageName: com.google.android.gms
+12-14 21:51:46.950   840  4805 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
+12-14 21:51:46.951   522   624 I InputReader: Reconfiguring input devices, changes=KEYBOARD_LAYOUTS
+12-14 21:51:46.959   840  4805 I Role    : com.google.android.gms not qualified for android.app.role.SYSTEM_CALL_STREAMING due to missing RequiredComponent{mIntentFilterData=IntentFilterData{mAction='android.telecom.CallStreamingService', mCategories='[]', mDataScheme='null', mDataType='null'}, mMinTargetSdkVersion=1, mFlags='0', mPermission='android.permission.BIND_CALL_STREAMING_SERVICE', mQueryFlags=0, mMetaData=[]}
+12-14 21:51:46.959   839   915 D StylusManager: Stylus InputDevice changed: 13 virtio_input_multi_touch_10
+12-14 21:51:46.959   840  4805 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.SYSTEM_CALL_STREAMING
+12-14 21:51:46.960   840  4805 W Role    : Default holder doesn't have required signing certificate: com.google.android.apps.work.clouddpc:23962F4B43B9857638EA66F4D419518EAE282491ACDA4B94707BD59003C45E58
+12-14 21:51:46.967   839   915 D StylusManager: Stylus InputDevice changed: 11 virtio_input_multi_touch_8
+12-14 21:51:46.969   839   915 D StylusManager: Stylus InputDevice changed: 14 virtio_input_multi_touch_11
+12-14 21:51:46.978   839   915 D StylusManager: Stylus InputDevice changed: 10 virtio_input_multi_touch_7
+12-14 21:51:46.979   839   915 D StylusManager: Stylus InputDevice changed: 9 virtio_input_multi_touch_6
+12-14 21:51:46.980  5383  5650 I Checkin : [CheckinRequestProcessor] updateCheckinIdTokenFileFromResponse, Reading existing AID
+12-14 21:51:46.988   839   915 D StylusManager: Stylus InputDevice changed: 6 virtio_input_multi_touch_3
+12-14 21:51:46.989   839   915 D StylusManager: Stylus InputDevice changed: 5 virtio_input_multi_touch_2
+12-14 21:51:46.991  5383  5650 I Checkin : [CheckinRequestProcessor] Default Task : Checkin Succeeded: https://android.googleapis.com/checkin (fragment #1).
+12-14 21:51:46.995   839   915 D StylusManager: Stylus InputDevice changed: 4 virtio_input_multi_touch_1
+12-14 21:51:47.005   839   915 D StylusManager: Stylus InputDevice changed: 8 virtio_input_multi_touch_5
+12-14 21:51:47.022   839   915 D StylusManager: Stylus InputDevice changed: 7 virtio_input_multi_touch_4
+12-14 21:51:47.024   839   915 D StylusManager: Stylus InputDevice changed: 12 virtio_input_multi_touch_9
+12-14 21:51:47.027  1600  1600 I AiAiEcho: AppFetcherImpl onPackageChanged com.google.android.gms.
+12-14 21:51:47.028  1600  2816 I AiAiEcho: AppIndexer Package:[com.google.android.gms] UserProfile:[0] Enabled:[true].
+12-14 21:51:47.029  1600  2816 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.google.android.gms], userId:[0], reason:[package is updated.].
+12-14 21:51:47.039  5383  5650 I Checkin : [CheckinOperation] Checkin Operation finished with result: SUCCESS finish time: 144839.
+12-14 21:51:47.052  5383  5747 I AccountSeedingPrefetchI: AccountSeedingPrefetchInit intent operation started. [CONTEXT service_id=42 ]
+12-14 21:51:47.061  5291  5739 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package: flg=0x45000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-14 21:51:47.070  5383  5478 I Icing   : updateResources: need to parse arkh{com.google.android.gms}
+12-14 21:51:47.073  5291  5746 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-14 21:51:47.093  5291  5641 W SystemServiceRegistry: No service published for: contexthub
+12-14 21:51:47.129  5079  5087 I .prostellis.awe: NativeAlloc concurrent copying GC freed 13453(527KB) AllocSpace objects, 2(40KB) LOS objects, 49% free, 3686KB/7373KB, paused 87.915ms,6us total 113.900ms
+12-14 21:51:47.182  5291  5323 I GCoreUlr: WorldUpdater received intent Intent { act=com.google.android.location.reporting.ACTION_UPDATE_WORLD cmp=com.google.android.gms/com.google.android.location.reporting.service.DispatchingService (has extras) } with receiverAction init
+12-14 21:51:47.190  3067  5290 W SystemServiceRegistry: No service published for: persistent_data_block
+12-14 21:51:47.245  5291  5670 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 144 [CONTEXT service_id=218 ]
+12-14 21:51:47.246  5291  5670 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 109 uptime_millis: 109 exec_start_elapsed_seconds: 144 [CONTEXT service_id=218 ]
+12-14 21:51:47.249  5291  5323 I GCoreUlr: WorldUpdater:init: Ensuring that reporting is stopped because of reasons: (no Google accounts)
+12-14 21:51:47.258  5291  5323 I GCoreUlr: Unbound from all signal providers.
+12-14 21:51:47.264  5291  5291 I GCoreUlr: Unbound from all signal providers.
+12-14 21:51:47.264  5291  5291 I GCoreUlr: Stopping handler for UlrDispSvcFast
+12-14 21:51:47.280   335  5769 I resolv  : GetAddrInfoHandler::run: {100 786532 100 983140 10131 0}
+12-14 21:51:47.283   335  5771 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-14 21:51:47.283   335  5771 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x764a75760e50
+12-14 21:51:47.283   335  5771 I resolv  : doQuery: rcode=0, ancount=8, return value=164
+12-14 21:51:47.284   335  5770 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-14 21:51:47.284   335  5770 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x76494575e790
+12-14 21:51:47.285   335  5770 I resolv  : doQuery: rcode=0, ancount=8, return value=260
+12-14 21:51:47.289  5383  5448 D TrafficStats: tagSocket(153) with statsTag=0x30003000, statsUid=-1
+12-14 21:51:47.305  5291  5714 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 145 [CONTEXT service_id=218 ]
+12-14 21:51:47.306  5383  5448 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-14 21:51:47.306  5383  5448 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-14 21:51:47.306  5383  5448 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-14 21:51:47.310  5291  5323 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 12 uptime_millis: 12 exec_start_elapsed_seconds: 145 [CONTEXT service_id=218 ]
+12-14 21:51:47.334  5291  5742 I TapAndPay: Disabling TapAndPay HCE service [CONTEXT service_id=79 ]
+12-14 21:51:47.336  5291  5714 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 145 [CONTEXT service_id=218 ]
+12-14 21:51:47.340  5291  5323 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 10 uptime_millis: 10 exec_start_elapsed_seconds: 145 [CONTEXT service_id=218 ]
+12-14 21:51:47.344  5383  5487 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-14 21:51:47.344  5383  5487 I Icing   : Indexing done com.google.android.gms-apps
+12-14 21:51:47.356  5291  5742 I TapAndPay: Disabling TapAndPay HCE service [CONTEXT service_id=79 ]
+12-14 21:51:47.357  5383  5478 W Pay     : Active account was null, notification task will be cancelled. [CONTEXT service_id=198 ]
+12-14 21:51:47.358  5383  5478 E Pay     : [Migration operation] Active tapandpay account not found! [CONTEXT service_id=198 ]
+12-14 21:51:47.358  5291  5714 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 145 [CONTEXT service_id=218 ]
+12-14 21:51:47.372  5383  5478 I Pay     : Migration flag not enabled. [CONTEXT service_id=198 ]
+12-14 21:51:47.378  5383  5478 I Pay     : Migration already completed. [CONTEXT service_id=198 ]
+12-14 21:51:47.380  5383  5478 I Pay     : Migration already completed. [CONTEXT service_id=198 ]
+12-14 21:51:47.381  5383  5478 I Pay     : Migration flag not enabled. [CONTEXT service_id=198 ]
+12-14 21:51:47.383  5383  5478 I Pay     : Migration flag not enabled. [CONTEXT service_id=198 ]
+12-14 21:51:47.384  5383  5478 I Pay     : Migration flag not enabled. [CONTEXT service_id=198 ]
+12-14 21:51:47.384  5383  5478 I Pay     : Migration flag not enabled. [CONTEXT service_id=198 ]
+12-14 21:51:47.385  5383  5478 I Pay     : [SeTosMigration] walletJpEligibility is not enabled [CONTEXT service_id=198 ]
+12-14 21:51:47.393  5383  5478 I Pay     : Wallet install state NOT_INSTALLED [CONTEXT service_id=198 ]
+12-14 21:51:47.396  5383  5478 I Pay     : Migration flag not enabled. [CONTEXT service_id=198 ]
+12-14 21:51:47.399  5291  5323 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 47 uptime_millis: 47 exec_start_elapsed_seconds: 145 [CONTEXT service_id=218 ]
+12-14 21:51:47.410  4289  4389 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of bdxy@e8808dd
+12-14 21:51:47.416  5383  5756 I PeopleGalProvider: Gal directories started.
+12-14 21:51:47.417  5383  5756 I PeopleGalProvider: Method 1 completed.
+12-14 21:51:47.417  5383  5756 I PeopleGalProvider: Method 1 finished successfully.
+12-14 21:51:47.455  5383  5447 I Pay     : Device does not support HCE. [CONTEXT service_id=198 ]
+12-14 21:51:47.456  5291  5323 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 145 [CONTEXT service_id=218 ]
+12-14 21:51:47.462  5291  5714 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 2 elapsed_millis: 28 uptime_millis: 28 exec_start_elapsed_seconds: 145 [CONTEXT service_id=218 ]
+12-14 21:51:47.511  5291  5323 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 145 [CONTEXT service_id=218 ]
+12-14 21:51:47.513  5291  5670 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:5 result: 2 elapsed_millis: 28 uptime_millis: 28 exec_start_elapsed_seconds: 145 [CONTEXT service_id=218 ]
+12-14 21:51:47.534  5291  5714 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.auth.account.be.legacy.AuthCronService started execution. cause:5 exec_start_elapsed_seconds: 145 [CONTEXT service_id=218 ]
+12-14 21:51:47.550  5291  5714 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.auth.account.be.legacy.AuthCronService finished executing. cause:5 result: 3 elapsed_millis: 21 uptime_millis: 21 exec_start_elapsed_seconds: 145 [CONTEXT service_id=218 ]
+12-14 21:51:47.569  5291  5323 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.udc.service.UdcContextInitService started execution. cause:5 exec_start_elapsed_seconds: 145 [CONTEXT service_id=218 ]
+12-14 21:51:47.634  5291  5714 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.udc.service.UdcContextInitService finished executing. cause:5 result: 1 elapsed_millis: 69 uptime_millis: 69 exec_start_elapsed_seconds: 145 [CONTEXT service_id=218 ]
+12-14 21:51:47.811  5383  5448 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-14 21:51:47.811  5383  5448 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-14 21:51:47.811  5383  5448 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-14 21:51:48.129  5383  5448 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-14 21:51:48.130  5383  5448 I Icing   : Indexing done com.google.android.gms-apps
+12-14 21:51:48.649  1055  1055 D CarrierSvcBindHelper: onPackageModified: com.google.android.contacts
+12-14 21:51:48.650  1055  1055 D CarrierSvcBindHelper: No carrier app for: 0
+12-14 21:51:48.651   522   624 I InputReader: Reconfiguring input devices, changes=KEYBOARD_LAYOUTS
+12-14 21:51:48.653  1031  1031 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-14 21:51:48.653  1031  1031 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-14 21:51:48.653   840   866 I PermissionControllerServiceImpl: Updating user sensitive for uid 10153
+12-14 21:51:48.664   839   915 D StylusManager: Stylus InputDevice changed: 13 virtio_input_multi_touch_10
+12-14 21:51:48.667   839   839 D ControlsListingControllerImpl: ServiceConfig reloaded, count: 0
+12-14 21:51:48.667   839   915 D StylusManager: Stylus InputDevice changed: 11 virtio_input_multi_touch_8
+12-14 21:51:48.668   839   915 D StylusManager: Stylus InputDevice changed: 14 virtio_input_multi_touch_11
+12-14 21:51:48.668   839   915 D StylusManager: Stylus InputDevice changed: 10 virtio_input_multi_touch_7
+12-14 21:51:48.669  1055  1358 D ImsResolver: maybeAddedImsService, packageName: com.google.android.contacts
+12-14 21:51:48.676   839   915 D StylusManager: Stylus InputDevice changed: 9 virtio_input_multi_touch_6
+12-14 21:51:48.676   839   915 D StylusManager: Stylus InputDevice changed: 6 virtio_input_multi_touch_3
+12-14 21:51:48.680   839   915 D StylusManager: Stylus InputDevice changed: 5 virtio_input_multi_touch_2
+12-14 21:51:48.681   839   915 D StylusManager: Stylus InputDevice changed: 4 virtio_input_multi_touch_1
+12-14 21:51:48.682   839   915 D StylusManager: Stylus InputDevice changed: 8 virtio_input_multi_touch_5
+12-14 21:51:48.688   839   915 D StylusManager: Stylus InputDevice changed: 7 virtio_input_multi_touch_4
+12-14 21:51:48.688   839   915 D StylusManager: Stylus InputDevice changed: 12 virtio_input_multi_touch_9
+12-14 21:51:48.692   522   548 E system_server: No package ID 7f found for resource ID 0x7f080107.
+12-14 21:51:48.692   522   548 E system_server: No package ID 7f found for resource ID 0x7f150560.
+12-14 21:51:48.730  1098  1896 D EGL_emulation: app_time_stats: avg=3216.11ms min=17.90ms max=6414.33ms count=2
+12-14 21:51:48.758  1600  1600 I AiAiEcho: AppFetcherImpl onPackageChanged com.google.android.contacts.
+12-14 21:51:48.766  1600  2838 I AiAiEcho: AppIndexer Package:[com.google.android.contacts] UserProfile:[0] Enabled:[true].
+12-14 21:51:48.768  1600  2838 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.google.android.contacts], userId:[0], reason:[package is updated.].
+12-14 21:51:49.143  4289  4389 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of bdxy@e8808dd
+12-14 21:51:49.180  5291  5643 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package: flg=0x45000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-14 21:51:49.185  5291  5643 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-14 21:51:49.909  5079  5117 I TestRunner: finished: homeScreenViewsLoad(com.prostellis.awe.WidgetRenderTest)

@@ -1,0 +1,20 @@
+12-14 21:52:09.048  5079  5117 I TestRunner: started: drawsEveryIconStyle(com.prostellis.awe.WidgetRenderTest)
+12-14 21:52:09.811  5079  5117 W PathParser: Points are too far apart 4.000002671357121
+12-14 21:52:09.811  5079  5117 W PathParser: Points are too far apart 4.000002671357128
+12-14 21:52:09.833  5079  5117 W PathParser: Points are too far apart 4.000002671357121
+12-14 21:52:09.834  5079  5117 W PathParser: Points are too far apart 4.000002671357128
+12-14 21:52:09.991  5079  5117 W PathParser: Points are too far apart 4.000002671357121
+12-14 21:52:09.991  5079  5117 W PathParser: Points are too far apart 4.000002671357128
+12-14 21:52:10.006  5079  5117 W PathParser: Points are too far apart 4.000002671357121
+12-14 21:52:10.007  5079  5117 W PathParser: Points are too far apart 4.000002671357128
+12-14 21:52:10.117  5383  5383 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.ocr.service.internal.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsInternalApiService }
+12-14 21:52:10.155  5079  5117 W PathParser: Points are too far apart 4.000002671357121
+12-14 21:52:10.155  5079  5117 W PathParser: Points are too far apart 4.000002671357128
+12-14 21:52:10.175  5079  5117 W PathParser: Points are too far apart 4.000002671357121
+12-14 21:52:10.176  5079  5117 W PathParser: Points are too far apart 4.000002671357128
+12-14 21:52:10.329  5079  5117 W PathParser: Points are too far apart 4.000002671357121
+12-14 21:52:10.330  5079  5117 W PathParser: Points are too far apart 4.000002671357128
+12-14 21:52:10.345  5079  5117 W PathParser: Points are too far apart 4.000002671357121
+12-14 21:52:10.346  5079  5117 W PathParser: Points are too far apart 4.000002671357128
+12-14 21:52:10.601   839   839 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-14 21:52:11.076  5079  5117 I TestRunner: finished: drawsEveryIconStyle(com.prostellis.awe.WidgetRenderTest)

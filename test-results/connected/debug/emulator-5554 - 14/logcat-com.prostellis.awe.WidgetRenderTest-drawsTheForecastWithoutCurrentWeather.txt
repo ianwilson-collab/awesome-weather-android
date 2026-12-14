@@ -1,0 +1,2 @@
+12-14 21:52:11.129  5079  5117 I TestRunner: started: drawsTheForecastWithoutCurrentWeather(com.prostellis.awe.WidgetRenderTest)
+12-14 21:52:11.413  5079  5117 I TestRunner: finished: drawsTheForecastWithoutCurrentWeather(com.prostellis.awe.WidgetRenderTest)

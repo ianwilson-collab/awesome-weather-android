@@ -1,0 +1,99 @@
+12-14 21:51:54.363  5079  5117 I TestRunner: started: drawsLoadingStateBeforeTheFirstDownload(com.prostellis.awe.WidgetRenderTest)
+12-14 21:51:54.365  5383  5743 W PeoplePU: getComponentEnabledSetting failed.
+12-14 21:51:54.365  5383  5743 W PeoplePU: java.lang.IllegalArgumentException: Unknown component: ComponentInfo{com.google.android.syncadapters.contacts/com.google.android.syncadapters.contacts.ContactsSyncAdapterService}
+12-14 21:51:54.365  5383  5743 W PeoplePU: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3061)
+12-14 21:51:54.365  5383  5743 W PeoplePU: 	at android.os.Parcel.createException(Parcel.java:3041)
+12-14 21:51:54.365  5383  5743 W PeoplePU: 	at android.os.Parcel.readException(Parcel.java:3024)
+12-14 21:51:54.365  5383  5743 W PeoplePU: 	at android.os.Parcel.readException(Parcel.java:2966)
+12-14 21:51:54.365  5383  5743 W PeoplePU: 	at android.content.pm.IPackageManager$Stub$Proxy.getComponentEnabledSetting(IPackageManager.java:6034)
+12-14 21:51:54.365  5383  5743 W PeoplePU: 	at android.app.ApplicationPackageManager.getComponentEnabledSetting(ApplicationPackageManager.java:3097)
+12-14 21:51:54.365  5383  5743 W PeoplePU: 	at bvox.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-14 21:51:54.365  5383  5743 W PeoplePU: 	at bvgq.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):5)
+12-14 21:51:54.365  5383  5743 W PeoplePU: 	at com.google.android.gms.people.service.SettingsChangedBroadcastIntentOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):11)
+12-14 21:51:54.365  5383  5743 W PeoplePU: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-14 21:51:54.365  5383  5743 W PeoplePU: 	at zhv.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-14 21:51:54.365  5383  5743 W PeoplePU: 	at hjm.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-14 21:51:54.365  5383  5743 W PeoplePU: 	at hjl.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):11)
+12-14 21:51:54.365  5383  5743 W PeoplePU: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-14 21:51:54.365  5383  5743 W PeoplePU: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-14 21:51:54.365  5383  5743 W PeoplePU: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-14 21:51:54.365  5383  5743 W PeoplePU: 	at java.lang.Thread.run(Thread.java:1012)
+12-14 21:51:54.365  5383  5743 W PeoplePU: Caused by: android.os.RemoteException: Remote stack trace:
+12-14 21:51:54.365  5383  5743 W PeoplePU: 	at com.android.server.pm.ComputerEngine.getComponentEnabledSettingInternal(ComputerEngine.java:5159)
+12-14 21:51:54.365  5383  5743 W PeoplePU: 	at com.android.server.pm.ComputerEngine.getComponentEnabledSetting(ComputerEngine.java:5141)
+12-14 21:51:54.365  5383  5743 W PeoplePU: 	at com.android.server.pm.IPackageManagerBase.getComponentEnabledSetting(IPackageManagerBase.java:388)
+12-14 21:51:54.365  5383  5743 W PeoplePU: 	at android.content.pm.IPackageManager$Stub.onTransact(IPackageManager.java:3012)
+12-14 21:51:54.365  5383  5743 W PeoplePU: 	at com.android.server.pm.PackageManagerService$IPackageManagerImpl.onTransact(PackageManagerService.java:6334)
+12-14 21:51:54.365  5383  5743 W PeoplePU:
+12-14 21:51:54.368  5383  5801 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-14 21:51:54.369  5383  5801 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-14 21:51:54.372  5383  5743 I FsaEntryPointSwitcher: setting component enabled=1 for com.google.android.gms.people.sync.focus.ContactsSyncAdapterService
+12-14 21:51:54.373  5383  5798 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-14 21:51:54.379  5383  5743 I FsaEntryPointSwitcher: Setting component enabled succeeds.
+12-14 21:51:54.379  5383  5743 W PeoplePU: getComponentEnabledSetting failed.
+12-14 21:51:54.379  5383  5743 W PeoplePU: java.lang.IllegalArgumentException: Unknown component: ComponentInfo{com.google.android.syncadapters.contacts/com.google.android.syncadapters.contacts.ContactsSyncAdapterService}
+12-14 21:51:54.379  5383  5743 W PeoplePU: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3061)
+12-14 21:51:54.379  5383  5743 W PeoplePU: 	at android.os.Parcel.createException(Parcel.java:3041)
+12-14 21:51:54.379  5383  5743 W PeoplePU: 	at android.os.Parcel.readException(Parcel.java:3024)
+12-14 21:51:54.379  5383  5743 W PeoplePU: 	at android.os.Parcel.readException(Parcel.java:2966)
+12-14 21:51:54.379  5383  5743 W PeoplePU: 	at android.content.pm.IPackageManager$Stub$Proxy.getComponentEnabledSetting(IPackageManager.java:6034)
+12-14 21:51:54.379  5383  5743 W PeoplePU: 	at android.app.ApplicationPackageManager.getComponentEnabledSetting(ApplicationPackageManager.java:3097)
+12-14 21:51:54.379  5383  5743 W PeoplePU: 	at bvox.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-14 21:51:54.379  5383  5743 W PeoplePU: 	at bvgq.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):29)
+12-14 21:51:54.379  5383  5743 W PeoplePU: 	at com.google.android.gms.people.service.SettingsChangedBroadcastIntentOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):11)
+12-14 21:51:54.379  5383  5743 W PeoplePU: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-14 21:51:54.379  5383  5743 W PeoplePU: 	at zhv.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-14 21:51:54.379  5383  5743 W PeoplePU: 	at hjm.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-14 21:51:54.379  5383  5743 W PeoplePU: 	at hjl.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):11)
+12-14 21:51:54.379  5383  5743 W PeoplePU: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-14 21:51:54.379  5383  5743 W PeoplePU: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-14 21:51:54.379  5383  5743 W PeoplePU: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-14 21:51:54.379  5383  5743 W PeoplePU: 	at java.lang.Thread.run(Thread.java:1012)
+12-14 21:51:54.380  5383  5798 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-14 21:51:54.383  5383  5743 W PeoplePU: getComponentEnabledSetting failed.
+12-14 21:51:54.383  5383  5743 W PeoplePU: java.lang.IllegalArgumentException: Unknown component: ComponentInfo{com.google.android.syncadapters.contacts/com.google.android.syncadapters.contacts.ProxyGalProvider}
+12-14 21:51:54.383  5383  5743 W PeoplePU: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3061)
+12-14 21:51:54.383  5383  5743 W PeoplePU: 	at android.os.Parcel.createException(Parcel.java:3041)
+12-14 21:51:54.383  5383  5743 W PeoplePU: 	at android.os.Parcel.readException(Parcel.java:3024)
+12-14 21:51:54.383  5383  5743 W PeoplePU: 	at android.os.Parcel.readException(Parcel.java:2966)
+12-14 21:51:54.383  5383  5743 W PeoplePU: 	at android.content.pm.IPackageManager$Stub$Proxy.getComponentEnabledSetting(IPackageManager.java:6034)
+12-14 21:51:54.383  5383  5743 W PeoplePU: 	at android.app.ApplicationPackageManager.getComponentEnabledSetting(ApplicationPackageManager.java:3097)
+12-14 21:51:54.383  5383  5743 W PeoplePU: 	at bvox.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-14 21:51:54.383  5383  5743 W PeoplePU: 	at buru.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-14 21:51:54.383  5383  5743 W PeoplePU: 	at com.google.android.gms.people.service.SettingsChangedBroadcastIntentOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
+12-14 21:51:54.383  5383  5743 W PeoplePU: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-14 21:51:54.383  5383  5743 W PeoplePU: 	at zhv.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-14 21:51:54.383  5383  5743 W PeoplePU: 	at hjm.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-14 21:51:54.383  5383  5743 W PeoplePU: 	at hjl.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):11)
+12-14 21:51:54.383  5383  5743 W PeoplePU: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-14 21:51:54.383  5383  5743 W PeoplePU: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-14 21:51:54.383  5383  5743 W PeoplePU: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-14 21:51:54.383  5383  5743 W PeoplePU: 	at java.lang.Thread.run(Thread.java:1012)
+12-14 21:51:54.389  5383  5798 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-14 21:51:54.395  5291  5746 I PTCommittedOperation: Receive new configuration for com.google.android.gms.gcm
+12-14 21:51:54.406  5383  5743 I PeopleGalProvider: Gal directories started.
+12-14 21:51:54.406  5383  5743 I PeopleGalProvider: Method 1 completed.
+12-14 21:51:54.406  5383  5743 I PeopleGalProvider: Method 1 finished successfully.
+12-14 21:51:54.410  1031  1031 D BluetoothPbapService:  onChange on contact uri
+12-14 21:51:54.411  5383  5743 I GalProviderController: setting component enabled=1 for com.google.android.gms.people.service.galprovider.PeopleGalProvider
+12-14 21:51:54.412  5383  5743 I GalProviderController: Setting component enabled succeeds.
+12-14 21:51:54.415  5383  5743 I PeopleGalProvider: Gal directories started.
+12-14 21:51:54.415  5383  5743 I PeopleGalProvider: Method 1 completed.
+12-14 21:51:54.416  5383  5743 I PeopleGalProvider: Method 1 finished successfully.
+12-14 21:51:54.418  5383  5743 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-14 21:51:54.419  5383  5743 V Backup  : [PhenotypeConfigIO] Phenotype broadcast received for different package
+12-14 21:51:54.419  5383  5743 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-14 21:51:54.420  5383  5798 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-14 21:51:54.420  5383  5453 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-14 21:51:54.421  5383  5453 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-14 21:51:54.422  5383  5798 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-14 21:51:54.422  5383  5798 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.gcm [CONTEXT service_id=340 ]
+12-14 21:51:54.422  5383  5798 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-14 21:51:54.423  5383  5798 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-14 21:51:54.424  5383  5453 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-14 21:51:54.425  5383  5453 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-14 21:51:54.425  5383  5453 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-14 21:51:54.440  1031  5820 D BluetoothPbapUtils: primaryVersionCounter = 0, secondaryVersionCounter=0
+12-14 21:51:54.449  4289  4342 I BuglePhenotype: Notify about updates in current package [CONTEXT current_package_name="com.google.android.ims.library" ]
+12-14 21:51:54.450  4289  4342 I Bugle   : RcsAvailabilityUtilForProvisioningEngineV2: onCsLibPhenotypeUpdated
+12-14 21:51:54.451  5079  5117 I TestRunner: finished: drawsLoadingStateBeforeTheFirstDownload(com.prostellis.awe.WidgetRenderTest)

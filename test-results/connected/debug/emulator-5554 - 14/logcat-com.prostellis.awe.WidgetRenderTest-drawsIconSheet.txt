@@ -1,0 +1,6 @@
+12-14 21:52:11.077  5079  5117 I TestRunner: started: drawsIconSheet(com.prostellis.awe.WidgetRenderTest)
+12-14 21:52:11.097  5079  5117 W PathParser: Points are too far apart 4.000002671357121
+12-14 21:52:11.098  5079  5117 W PathParser: Points are too far apart 4.000002671357128
+12-14 21:52:11.101  5079  5117 W PathParser: Points are too far apart 4.000002671357121
+12-14 21:52:11.102  5079  5117 W PathParser: Points are too far apart 4.000002671357128
+12-14 21:52:11.127  5079  5117 I TestRunner: finished: drawsIconSheet(com.prostellis.awe.WidgetRenderTest)

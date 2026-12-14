@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuite name="com.prostellis.awe.ClockRenderTest" tests="25" failures="0" errors="0" skipped="0" time="55.357" timestamp="2026-12-14T21:52:11" hostname="localhost">
+  <properties>
+    <property name="device" value="emulator-5554 - 14" />
+    <property name="flavor" value="" />
+    <property name="project" value=":app" />
+  </properties>
+  <testcase name="drawsColorsAndGlow" classname="com.prostellis.awe.ClockRenderTest" time="1.958" />
+  <testcase name="homeScreenViewsAndSettingsLoad" classname="com.prostellis.awe.ClockRenderTest" time="0.295" />
+  <testcase name="drawsEverySizeAndOption" classname="com.prostellis.awe.ClockRenderTest" time="6.176" />
+  <testcase name="tapAreasFollowTheWeatherBlock" classname="com.prostellis.awe.ClockRenderTest" time="0.152" />
+  <testcase name="drawsTransparencyAndEveryBackgroundStyle" classname="com.prostellis.awe.ClockRenderTest" time="0.454" />
+  <testcase name="drawsTheWeatherLine" classname="com.prostellis.awe.ClockRenderTest" time="1.915" />
+  <testcase name="drawsEveryClockStyle" classname="com.prostellis.awe.ClockRenderTest" time="1.43" />
+  <testcase name="drawsEveryGlowStrength" classname="com.prostellis.awe.WidgetRenderTest" time="6.15" />
+  <testcase name="drawsEveryBackgroundStyle" classname="com.prostellis.awe.WidgetRenderTest" time="11.852" />
+  <testcase name="homeScreenViewsLoad" classname="com.prostellis.awe.WidgetRenderTest" time="3.141" />
+  <testcase name="drawsTransparencyOverAWallpaper" classname="com.prostellis.awe.WidgetRenderTest" time="1.006" />
+  <testcase name="drawsMtHoodThroughTheYear" classname="com.prostellis.awe.WidgetRenderTest" time="1.66" />
+  <testcase name="drawsExtremeTemperaturesWithoutOverlap" classname="com.prostellis.awe.WidgetRenderTest" time="1.08" />
+  <testcase name="drawsTheForecastWithoutRainAmounts" classname="com.prostellis.awe.WidgetRenderTest" time="0.712" />
+  <testcase name="drawsLoadingStateBeforeTheFirstDownload" classname="com.prostellis.awe.WidgetRenderTest" time="0.072" />
+  <testcase name="drawsEveryWidgetAndWidth" classname="com.prostellis.awe.WidgetRenderTest" time="5.576" />
+  <testcase name="everyWidgetHasRefreshOnlyTheForecastHasSettings" classname="com.prostellis.awe.WidgetRenderTest" time="1.055" />
+  <testcase name="everySkyPictureIsBundled" classname="com.prostellis.awe.WidgetRenderTest" time="1.308" />
+  <testcase name="drawsTheWeatherTint" classname="com.prostellis.awe.WidgetRenderTest" time="0.407" />
+  <testcase name="drawsTemperatureColors" classname="com.prostellis.awe.WidgetRenderTest" time="4.571" />
+  <testcase name="settingsScreenLoads" classname="com.prostellis.awe.WidgetRenderTest" time="0.902" />
+  <testcase name="marksEventDays" classname="com.prostellis.awe.WidgetRenderTest" time="0.754" />
+  <testcase name="drawsEveryIconStyle" classname="com.prostellis.awe.WidgetRenderTest" time="2.032" />
+  <testcase name="drawsIconSheet" classname="com.prostellis.awe.WidgetRenderTest" time="0.051" />
+  <testcase name="drawsTheForecastWithoutCurrentWeather" classname="com.prostellis.awe.WidgetRenderTest" time="0.278" />
+</testsuite>
